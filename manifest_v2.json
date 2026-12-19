@@ -1,0 +1,51 @@
+{
+  "item": {
+    "id": "com.cheel.scheduleinhand",
+    "restype": "quick_app",
+    "name": "掌上小课表",
+    "description": "掌上小课表 —— 把课表搬进小米手环\n1.课表传输：通过安卓 App「课表同步器」或 AstroBox 插件，把课表一键发送到手环 \n2.AI 生成课表：复制内置 AI 提示词，交给任意 AI 整理文字或课表照片，返回课表 JSON，导入即可\n3.抬腕看课：按天显示课程名、上课时间与任课老师；实时显示下一节课程；点击星期几或左右滑动切换课表显示\n4.手环上改课：设置 → 点课程（有重启概率，不建议使用）",
+    "preview": [
+      "media/44338b018f394ddf63ba470bf32aadec.png",
+      "media/91a9188b1b22ec4089672c1c957323a1.jpg",
+      "media/5fde490bd07a028a01054c6738ffea07.png"
+    ],
+    "icon": "media/6ddf833e96598661a0300edf0451018e.png",
+    "cover": "media/47c0a59301da63f3ecca577f4d4b4702.jpg",
+    "author": [
+      {
+        "name": "bandbbs_656157",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "同步器/插件",
+      "url": "https://dqr.cn/oZs5RC/qrDYEX3",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.cheel.scheduleinhand.release.1.1.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.cheel.scheduleinhand.release.1.1.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.cheel.scheduleinhand.release.1.1.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.cheel.scheduleinhand.release.1.1.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
